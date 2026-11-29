@@ -10,6 +10,8 @@
 ## 🚀 Мои проекты
 **[Мой сайт-портфолио](https://vincerids.github.io/portfolio/)** — Личная визитка с описанием услуг и примерами работ.
 
+**[Интернет-магазин "Sneaker Store"](https://github.com/vincerids/sneaker-store)**: Интернет-магазин с личным кабинетом и панелью администратора. 
+
 [**Binance Telegram Notifier**](https://github.com/vincerids/binance-listing-bot): Скрипт для мониторинга новых листингов на Binance с отправкой уведомлений в Telegram.
   
 ## 📫 Как со мной связаться
