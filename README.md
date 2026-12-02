@@ -12,7 +12,7 @@
 
 **[Интернет-магазин "Sneaker Store"](https://github.com/vincerids/sneaker-store)**: Интернет-магазин с личным кабинетом и панелью администратора. 
 
-**[Уведомления о заказах на сайте]**(https://github.com/vincerids/order-info-bot): Скрипт для получения информации о новых заказах на сайте в Telegram.
+**[Уведомления о заказах на сайте](https://github.com/vincerids/order-info-bot)**: Скрипт для получения информации о новых заказах на сайте в Telegram.
 
 [**Binance Telegram Notifier**](https://github.com/vincerids/binance-listing-bot): Скрипт для мониторинга новых листингов на Binance с отправкой уведомлений в Telegram.
   
